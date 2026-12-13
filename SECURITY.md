@@ -8,6 +8,9 @@ Report vulnerabilities privately through GitHub:
 open the affected repository, go to **Security → Report a vulnerability**,
 and describe the issue, how to reproduce it and its impact.
 
+If you can't use GitHub's private reporting, email
+[security@bitmat.ch](mailto:security@bitmat.ch) instead.
+
 You can expect:
 
 - an acknowledgement within **7 days**,
