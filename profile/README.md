@@ -8,7 +8,7 @@
 
 | Project | Description |
 |---|---|
-| _coming soon_ | |
+| [oxiscan](https://github.com/bitmat-ch/oxiscan) | Fast, self-contained network IP scanner with a native GUI, written in Rust |
 
 ## Contributing
 
