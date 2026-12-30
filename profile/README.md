@@ -9,6 +9,8 @@
 | Project | Description |
 |---|---|
 | [oxiscan](https://github.com/bitmat-ch/oxiscan) | Fast, self-contained network IP scanner with a native GUI, written in Rust |
+| [repz](https://github.com/bitmat-ch/repz) | Push-up, pull-up, sit-up and plank tracker for Android, written in Kotlin |
+| [drum.trainer](https://github.com/bitmat-ch/drum.trainer) | Drum practice web app: play along with MIDI tracks on an e-drum kit and get scored on timing, written in Go and Svelte |
 
 ## Contributing
 
